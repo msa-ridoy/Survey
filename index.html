@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+<title>Be Honest... 👀</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="blob blob-a"></div>
+  <div class="blob blob-b"></div>
+  <div class="blob blob-c"></div>
+
+  <main class="stage">
+
+    <!-- SCREEN 0: Opening -->
+    <section class="screen screen-open active" id="screen-open">
+      <div class="card">
+        <p class="eyebrow">psst</p>
+        <h1 class="big-line">WAIT... 👀</h1>
+        <p class="sub">I need to ask you something very important.</p>
+        <button class="btn btn-primary" id="startBtn">
+          <span>Click Me</span> 👀
+        </button>
+      </div>
+    </section>
+
+    <!-- SCREEN 1: Questions -->
+    <section class="screen screen-question" id="screen-question">
+      <div class="progress-wrap">
+        <div class="progress-track">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+        <p class="progress-label" id="progressLabel">1 / 5</p>
+      </div>
+
+      <div class="card question-card" id="questionCard">
+        <p class="eyebrow" id="topicEyebrow">Be honest... 👀</p>
+        <h2 class="question-text" id="questionText">
+          Have you prepared <span id="topicName">Argumentative Essay</span>?
+        </h2>
+
+        <div class="answer-zone" id="answerZone">
+          <button class="btn btn-yes" id="yesBtn">YES <span>😎</span></button>
+          <button class="btn btn-no" id="noBtn">NO <span>😭</span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 2: Final -->
+    <section class="screen screen-final" id="screen-final">
+      <div class="card final-card">
+        <div class="confetti-burst" id="confettiBurst"></div>
+        <p class="checkmark">🤫</p>
+        <h1 class="big-line">Okay... Your secrets<br />are safe 🤫</h1>
+        <p class="sub">Your answers have been recorded.</p>
+        <p class="final-note">Now go study. The exam isn't going to study itself. 😭📚</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Toast container for runaway-button messages -->
+  <div class="toast-container" id="toastContainer"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
